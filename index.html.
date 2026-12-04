@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para Emily ❤️</title>
+<style>
+body {
+  margin:0;
+  padding:25px;
+  background:linear-gradient(135deg,#f9dce5,#f2b8ca);
+  color:#79263f;
+  font-family:Georgia,serif;
+  text-align:center;
+}
+main {max-width:500px;margin:45px auto;}
+h1 {font-size:48px;font-style:italic;font-weight:normal;}
+button {
+  background:#922c4c;color:white;border:0;
+  padding:15px 25px;border-radius:30px;
+  font-size:16px;margin:15px;cursor:pointer;
+}
+.envelope {
+  background:#b94361;padding:65px 15px;
+  border-radius:12px;color:white;font-size:55px;
+  box-shadow:0 10px 25px #79263f44;
+}
+.letter {
+  display:none;background:#fffaf6;
+  padding:28px;border-radius:10px;
+  text-align:left;line-height:1.8;
+  margin-top:25px;box-shadow:0 8px 25px #79263f22;
+}
+.letter h2{text-align:center;font-style:italic;}
+.letter p{font-size:17px;}
+.signature{text-align:right;font-style:italic;}
+#surprise{display:none;text-align:center;color:#922c4c;}
+</style>
+</head>
+<body>
+<main>
+<p>UMA CARTINHA FEITA COM AMOR</p>
+<h1>Emily ❤️</h1>
+<p>Fiz isso aqui pensando em você...</p>
+
+<div class="envelope">💌</div>
+<p>Tenho uma coisinha para você!</p>
+<button onclick="abrir()">Abrir minha cartinha ❤️</button>
+
+<div class="letter" id="carta">
+<h2>Minha Emily,</h2>
+
+<p>Às vezes fico pensando em como é bom ter você na minha vida. Eu amo sua companhia, nossas conversas que parecem não ter fim e até nossos momentos jogando juntas.</p>
+
+<p>Amo seus jeitinhos, até quando você faz aquele biquinho e joga a cabeça KKKKK. São essas pequenas coisas que talvez você nem perceba, mas que fazem eu gostar ainda mais de você.</p>
+
+<p>Quero que saiba que você é muito importante pra mim. Amo ter alguém com quem posso conversar por horas, dividir momentos bobos e simplesmente aproveitar a companhia.</p>
+
+<p>Não preciso de grandes acontecimentos para ser feliz ao seu lado. Às vezes, só ter você ali já faz meu dia melhor.</p>
+
+<p>Obrigada por ser você e por fazer parte da minha vida. Eu amo você, minha bebezete. ❤️</p>
+
+<p class="signature">Com todo meu carinho,<br>sua menina ❤️</p>
+
+<div style="text-align:center">
+<button onclick="surpresa()">Tem mais uma coisinha... 💗</button>
+</div>
+
+<div id="surprise">
+<h2>💗</h2>
+<p>Se eu pudesse escolher de novo, ainda escolheria conhecer você e viver tudo isso que é nosso. Obrigada por existir na minha vida, meu amor.</p>
+<p>♡ Emily & eu ♡</p>
+</div>
+</div>
+</main>
+
+<script>
+function abrir(){
+ document.getElementById('carta').style.display='block';
+ document.getElementById('carta').scrollIntoView({behavior:'smooth'});
+}
+function surpresa(){
+ document.getElementById('surprise').style.display='block';
+}
+</script>
+</body>
+</html>
